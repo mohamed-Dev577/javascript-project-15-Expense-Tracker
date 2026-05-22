@@ -31,7 +31,7 @@ expense-tracker/
 ├── style.css
 ├── script.js
 ├── README.md
-└── screenshot.png
+
 ```
 
 ---
